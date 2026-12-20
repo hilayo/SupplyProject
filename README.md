@@ -1,6 +1,7 @@
 # מערכת ניהול הזמנות מספקים
 
 פרויקט לדוגמה לניהול הזמנות רכש וקבלת החלטות מבוססות נתונים. המערכת מורכבת מ־frontend ב־React, backend ב־ASP.NET Core עם SQLite, ואסיסטנט Python לצ'אט וחיפוש הערות ספקים.
+<img width="1562" height="847" alt="image" src="https://github.com/user-attachments/assets/185c1de0-dbd8-4e57-a54a-ebe5d6716103" />
 
 ## ארכיטקטורת המערכת
 
