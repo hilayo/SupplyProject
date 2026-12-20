@@ -24,11 +24,6 @@ SupplyDB.db                    מסד הנתונים הראשי
 
 ## הגדרת והרצת ה־Backend
 
-1. ודאו שמסד הנתונים קיים והנתיב ל־SQLite מוגדר בקובץ:
-
-```text
-backend/SupplyBackend/SupplyBackend/appsettings.json
-```
 
 ברירת המחדל היא נתיב מוחלט ל־`SupplyDB.db`. במחשב אחר יש לשנות את `Database:Path` לנתיב המתאים או להגדיר משתנה סביבה:
 
