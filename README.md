@@ -138,7 +138,9 @@ dotnet test
 
 ## מה הייתי משפרים אם היה לנו יום נוסף
 
-1. **חיבור מלא בין האסיסטנט לממשק:** יצירת API או עטיפה קיימת עבור אסיסטנט ה־Python והצגת צ'אט בתוך ה־frontend.
-3. **הגדרות סביבת הרצה מאוחדות:** קובץ `.env.example`, Docker Compose והרצות backend/frontend בפקודה אחת.
-4. **בדיקות מקיפות יותר:** הוספת integration tests ל־controller ול־SQLite, בדיקות frontend לטעינה/סינון ושגיאות, ובדיקות AI עם fallback אמיתי.
-6. **שיפורי אבטחה וניהול כשל:** Rate limiting, authentication/authorization, timeout ו־retry למודל, והסתרת פרטי שגיאה בסביבת production.
+חיבור מלא בין האסיסטנט לממשק:** יצירת API או עטיפה קיימת עבור אסיסטנט ה־Python והצגת צ'אט בתוך ה־frontend.
+ **הגדרות סביבת הרצה מאוחדות:** קובץ `.env.example`, Docker Compose והרצות backend/frontend בפקודה אחת.
+ **בדיקות מקיפות יותר:** הוספת integration tests ל־controller ול־SQLite, בדיקות frontend לטעינה/סינון ושגיאות, ובדיקות AI עם fallback אמיתי.
+ **שיפורי אבטחה וניהול כשל:** Rate limiting, authentication/authorization, timeout ו־retry למודל, והסתרת פרטי שגיאה בסביבת production.
+הוספת  Logging באמצעות Serilog בצד ה-Backend
+
