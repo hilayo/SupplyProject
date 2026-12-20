@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BL/BL.csproj" />
+  <Project Path="DAL/DAL.csproj" />
+  <Project Path="SupplyBackend.Tests/SupplyBackend.Tests.csproj" />
+  <Project Path="SupplyBackend/SupplyBackend.csproj" />
+</Solution>

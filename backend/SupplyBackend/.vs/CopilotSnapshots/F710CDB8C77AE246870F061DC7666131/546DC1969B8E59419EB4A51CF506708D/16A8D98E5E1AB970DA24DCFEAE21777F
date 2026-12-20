@@ -1,0 +1,15 @@
+﻿namespace BL;
+
+public interface IOrderService
+{
+    Task<IReadOnlyList<OrderDto>> GetOrdersAsync(long? supplierId, string? status, CancellationToken cancellationToken = default);
+
+    Task<DeliveryResult> DeliverAsync(long id, CancellationToken cancellationToken = default);
+}
+
+public enum DeliveryResult
+{
+    Delivered,
+    NotFound,
+    NotOpen
+}

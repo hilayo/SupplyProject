@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93AC9E4B-4DD6-92C7-0B1C-9C1BF2917885}|SupplyBackend.Tests\\SupplyBackend.Tests.csproj|d:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\supply\\backend\\supplybackend\\supplybackend.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93AC9E4B-4DD6-92C7-0B1C-9C1BF2917885}|SupplyBackend.Tests\\SupplyBackend.Tests.csproj|solutionrelative:supplybackend.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93AC9E4B-4DD6-92C7-0B1C-9C1BF2917885}|SupplyBackend.Tests\\SupplyBackend.Tests.csproj|d:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\supply\\backend\\supplybackend\\supplybackend.tests\\supplybackend.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{93AC9E4B-4DD6-92C7-0B1C-9C1BF2917885}|SupplyBackend.Tests\\SupplyBackend.Tests.csproj|solutionrelative:supplybackend.tests\\supplybackend.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\supply\\backend\\supplybackend\\dal\\sqliteorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\sqliteorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hilal\\.copilot\\plans\\plan-centralize-api-error-handling.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|MarkdownSecurePreview"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\supply\\backend\\supplybackend\\dal\\supplydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\supplydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB8B644D-6BA6-17BA-F429-170048562675}|SupplyBackend\\SupplyBackend.csproj|d:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\supply\\backend\\supplybackend\\supplybackend\\middleware\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB8B644D-6BA6-17BA-F429-170048562675}|SupplyBackend\\SupplyBackend.csproj|solutionrelative:supplybackend\\middleware\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB8B644D-6BA6-17BA-F429-170048562675}|SupplyBackend\\SupplyBackend.csproj|d:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\supply\\backend\\supplybackend\\supplybackend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DB8B644D-6BA6-17BA-F429-170048562675}|SupplyBackend\\SupplyBackend.csproj|solutionrelative:supplybackend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9372134D-1611-7D77-0539-DBBD897F17B7}|BL\\BL.csproj|d:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\supply\\backend\\supplybackend\\bl\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9372134D-1611-7D77-0539-DBBD897F17B7}|BL\\BL.csproj|solutionrelative:bl\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB8B644D-6BA6-17BA-F429-170048562675}|SupplyBackend\\SupplyBackend.csproj|d:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\supply\\backend\\supplybackend\\supplybackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB8B644D-6BA6-17BA-F429-170048562675}|SupplyBackend\\SupplyBackend.csproj|solutionrelative:supplybackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB8B644D-6BA6-17BA-F429-170048562675}|SupplyBackend\\SupplyBackend.csproj|d:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\supply\\backend\\supplybackend\\supplybackend\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB8B644D-6BA6-17BA-F429-170048562675}|SupplyBackend\\SupplyBackend.csproj|solutionrelative:supplybackend\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9372134D-1611-7D77-0539-DBBD897F17B7}|BL\\BL.csproj|d:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\supply\\backend\\supplybackend\\bl\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9372134D-1611-7D77-0539-DBBD897F17B7}|BL\\BL.csproj|solutionrelative:bl\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\supply\\backend\\supplybackend\\dal\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9372134D-1611-7D77-0539-DBBD897F17B7}|BL\\BL.csproj|d:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\supply\\backend\\supplybackend\\bl\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9372134D-1611-7D77-0539-DBBD897F17B7}|BL\\BL.csproj|solutionrelative:bl\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SupplyBackend.Tests",
+              "DocumentMoniker": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\SupplyBackend.Tests\\SupplyBackend.Tests.csproj",
+              "RelativeDocumentMoniker": "SupplyBackend.Tests\\SupplyBackend.Tests.csproj",
+              "ToolTip": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\SupplyBackend.Tests\\SupplyBackend.Tests.csproj",
+              "RelativeToolTip": "SupplyBackend.Tests\\SupplyBackend.Tests.csproj",
+              "ViewState": "AgIAAAIAAAAAAAAAAAD4vwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-17T19:42:02.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\SupplyBackend.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "SupplyBackend.Tests\\UnitTest1.cs",
+              "ToolTip": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\SupplyBackend.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "SupplyBackend.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwA8AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T19:40:44.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SupplyDbContext.cs",
+              "DocumentMoniker": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\DAL\\SupplyDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\SupplyDbContext.cs",
+              "ToolTip": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\DAL\\SupplyDbContext.cs",
+              "RelativeToolTip": "DAL\\SupplyDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T19:31:00.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "plan-centralize-api-error-handling.md [Preview]",
+              "DocumentMoniker": "C:\\Users\\hilal\\.copilot\\plans\\plan-centralize-api-error-handling.md",
+              "ToolTip": "C:\\Users\\hilal\\.copilot\\plans\\plan-centralize-api-error-handling.md [Preview]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-17T17:40:33.758Z",
+              "EditorCaption": " [Preview]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ErrorHandlingMiddleware.cs",
+              "DocumentMoniker": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\SupplyBackend\\Middleware\\ErrorHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "SupplyBackend\\Middleware\\ErrorHandlingMiddleware.cs",
+              "ToolTip": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\SupplyBackend\\Middleware\\ErrorHandlingMiddleware.cs",
+              "RelativeToolTip": "SupplyBackend\\Middleware\\ErrorHandlingMiddleware.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:39:49.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\SupplyBackend\\appsettings.json",
+              "RelativeDocumentMoniker": "SupplyBackend\\appsettings.json",
+              "ToolTip": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\SupplyBackend\\appsettings.json",
+              "RelativeToolTip": "SupplyBackend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-17T17:37:21.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\BL\\OrderDto.cs",
+              "RelativeDocumentMoniker": "BL\\OrderDto.cs",
+              "ToolTip": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\BL\\OrderDto.cs",
+              "RelativeToolTip": "BL\\OrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:36:24.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\SupplyBackend\\Program.cs",
+              "RelativeDocumentMoniker": "SupplyBackend\\Program.cs",
+              "ToolTip": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\SupplyBackend\\Program.cs",
+              "RelativeToolTip": "SupplyBackend\\Program.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAApwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:36:23.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\SupplyBackend\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "SupplyBackend\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\SupplyBackend\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "SupplyBackend\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:34:11.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\BL\\IOrderService.cs",
+              "RelativeDocumentMoniker": "BL\\IOrderService.cs",
+              "ToolTip": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\BL\\IOrderService.cs",
+              "RelativeToolTip": "BL\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:34:11.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\DAL\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\IOrderRepository.cs",
+              "ToolTip": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\DAL\\IOrderRepository.cs",
+              "RelativeToolTip": "DAL\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:34:10.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\BL\\OrderService.cs",
+              "RelativeDocumentMoniker": "BL\\OrderService.cs",
+              "ToolTip": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\BL\\OrderService.cs",
+              "RelativeToolTip": "BL\\OrderService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAqwCkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:24:55.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SqliteOrderRepository.cs",
+              "DocumentMoniker": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\DAL\\SqliteOrderRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\SqliteOrderRepository.cs",
+              "ToolTip": "D:\\\u05D7\u05D9\u05E4\u05D5\u05E9 \u05E2\u05D1\u05D5\u05D3\u05D4 \u05D0\u05DC\u05D8\u05E9\u05D5\u05DC\u05E8\\bridgz proj\\Supply\\backend\\SupplyBackend\\DAL\\SqliteOrderRepository.cs",
+              "RelativeToolTip": "DAL\\SqliteOrderRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:24:48.134Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

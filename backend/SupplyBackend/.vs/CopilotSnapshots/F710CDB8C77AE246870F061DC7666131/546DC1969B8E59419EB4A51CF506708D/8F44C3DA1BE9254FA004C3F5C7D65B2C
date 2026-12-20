@@ -1,0 +1,15 @@
+﻿namespace BL;
+
+public interface IOrderService
+{
+    Task<PagedOrderDto> GetOrdersAsync(long? supplierId, string? status, int page, int pageSize, CancellationToken cancellationToken = default);
+
+    Task<DeliveryResult> DeliverAsync(long id, DateTimeOffset deliveredDate, CancellationToken cancellationToken = default);
+}
+
+public enum DeliveryResult
+{
+    Delivered,
+    NotFound,
+    NotOpen
+}

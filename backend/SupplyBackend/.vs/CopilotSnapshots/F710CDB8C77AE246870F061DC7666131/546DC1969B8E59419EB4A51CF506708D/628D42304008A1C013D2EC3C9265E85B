@@ -1,0 +1,10 @@
+﻿namespace DAL;
+
+public interface IOrderRepository
+{
+    Task<IReadOnlyList<OrderRecord>> GetOrdersAsync(OrderFilter filter, CancellationToken cancellationToken = default);
+
+    Task<OrderRecord?> GetByIdAsync(long id, CancellationToken cancellationToken = default);
+
+    Task<bool> MarkAsDeliveredAsync(long id, string deliveredDate, CancellationToken cancellationToken = default);
+}

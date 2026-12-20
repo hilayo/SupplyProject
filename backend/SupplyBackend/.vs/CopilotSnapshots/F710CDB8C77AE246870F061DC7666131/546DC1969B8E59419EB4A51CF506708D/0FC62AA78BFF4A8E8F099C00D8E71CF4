@@ -1,0 +1,95 @@
+﻿using Microsoft.Data.Sqlite;
+
+namespace DAL;
+
+public sealed class SqliteOrderRepository : IOrderRepository
+{
+    private readonly string _connectionString;
+
+    public SqliteOrderRepository(SqliteDatabaseInitializer database)
+    {
+        _connectionString = database.ConnectionString;
+    }
+
+    public async Task<IReadOnlyList<OrderRecord>> GetOrdersAsync(
+        OrderFilter filter,
+        CancellationToken cancellationToken = default)
+    {
+        await using var connection = new SqliteConnection(_connectionString);
+        await connection.OpenAsync(cancellationToken);
+
+        await using var command = connection.CreateCommand();
+        command.CommandText = """
+            SELECT o.id, o.supplier_id, s.name, o.amount, o.status,
+                   o.order_date, o.due_date, o.delivered_date
+            FROM orders o
+            INNER JOIN suppliers s ON s.id = o.supplier_id
+            WHERE (@supplierId IS NULL OR o.supplier_id = @supplierId)
+              AND (@status IS NULL OR o.status = @status)
+            ORDER BY o.id;
+            """;
+        command.Parameters.AddWithValue("@supplierId", (object?)filter.SupplierId ?? DBNull.Value);
+        command.Parameters.AddWithValue("@status", (object?)filter.Status ?? DBNull.Value);
+
+        var orders = new List<OrderRecord>();
+        await using var reader = await command.ExecuteReaderAsync(cancellationToken);
+        while (await reader.ReadAsync(cancellationToken))
+        {
+            orders.Add(ReadOrder(reader));
+        }
+
+        return orders;
+    }
+
+    public async Task<OrderRecord?> GetByIdAsync(long id, CancellationToken cancellationToken = default)
+    {
+        await using var connection = new SqliteConnection(_connectionString);
+        await connection.OpenAsync(cancellationToken);
+
+        await using var command = connection.CreateCommand();
+        command.CommandText = """
+            SELECT o.id, o.supplier_id, s.name, o.amount, o.status,
+                   o.order_date, o.due_date, o.delivered_date
+            FROM orders o
+            INNER JOIN suppliers s ON s.id = o.supplier_id
+            WHERE o.id = @id;
+            """;
+        command.Parameters.AddWithValue("@id", id);
+
+        await using var reader = await command.ExecuteReaderAsync(cancellationToken);
+        return await reader.ReadAsync(cancellationToken) ? ReadOrder(reader) : null;
+    }
+
+    public async Task<bool> MarkAsDeliveredAsync(
+        long id,
+        string deliveredDate,
+        CancellationToken cancellationToken = default)
+    {
+        await using var connection = new SqliteConnection(_connectionString);
+        await connection.OpenAsync(cancellationToken);
+
+        await using var command = connection.CreateCommand();
+        command.CommandText = """
+            UPDATE orders
+            SET status = 'delivered', delivered_date = @deliveredDate
+            WHERE id = @id AND status = 'open';
+            """;
+        command.Parameters.AddWithValue("@id", id);
+        command.Parameters.AddWithValue("@deliveredDate", deliveredDate);
+
+        return await command.ExecuteNonQueryAsync(cancellationToken) == 1;
+    }
+
+    private static OrderRecord ReadOrder(SqliteDataReader reader)
+    {
+        return new OrderRecord(
+            reader.GetInt64(0),
+            reader.GetInt64(1),
+            reader.GetString(2),
+            reader.GetDecimal(3),
+            reader.GetString(4),
+            reader.GetString(5),
+            reader.GetString(6),
+            reader.IsDBNull(7) ? null : reader.GetString(7));
+    }
+}

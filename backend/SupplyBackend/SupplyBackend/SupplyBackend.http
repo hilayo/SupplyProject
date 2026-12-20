@@ -1,0 +1,6 @@
+@SupplyBackend_HostAddress = http://localhost:5021
+
+GET {{SupplyBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,63 @@
+﻿using DAL;
+
+namespace BL;
+
+public sealed class OrderService : IOrderService
+{
+    private static readonly HashSet<string> ValidStatuses = ["open", "delivered", "cancelled"];
+    private readonly IOrderRepository _repository;
+
+    public OrderService(IOrderRepository repository)
+    {
+        _repository = repository;
+    }
+
+    public async Task<IReadOnlyList<OrderDto>> GetOrdersAsync(
+        long? supplierId,
+        string? status,
+        CancellationToken cancellationToken = default)
+    {
+        if (supplierId is <= 0)
+        {
+            throw new InvalidOrderFilterException("supplierId must be greater than zero.");
+        }
+
+        var normalizedStatus = string.IsNullOrWhiteSpace(status) ? null : status.Trim().ToLowerInvariant();
+        if (normalizedStatus is not null && !ValidStatuses.Contains(normalizedStatus))
+        {
+            throw new InvalidOrderFilterException("status must be one of: open, delivered, cancelled.");
+        }
+
+        var orders = await _repository.GetOrdersAsync(
+            new OrderFilter(supplierId, normalizedStatus), cancellationToken);
+        return orders.Select(ToDto).ToArray();
+    }
+
+    public async Task<DeliveryResult> DeliverAsync(long id, CancellationToken cancellationToken = default)
+    {
+        if (id <= 0)
+        {
+            return DeliveryResult.NotFound;
+        }
+
+        var delivered = await _repository.MarkAsDeliveredAsync(
+            id, DateTimeOffset.UtcNow.ToString("O"), cancellationToken);
+        if (delivered)
+        {
+            return DeliveryResult.Delivered;
+        }
+
+        var order = await _repository.GetByIdAsync(id, cancellationToken);
+        return order is null ? DeliveryResult.NotFound : DeliveryResult.NotOpen;
+    }
+
+    private static OrderDto ToDto(OrderRecord order) => new(
+        order.Id,
+        order.SupplierId,
+        order.SupplierName,
+        order.Amount,
+        order.Status,
+        order.OrderDate,
+        order.DueDate,
+        order.DeliveredDate);
+}

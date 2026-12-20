@@ -1,0 +1,11 @@
+﻿namespace BL;
+
+public sealed record OrderDto(
+    long Id,
+    long SupplierId,
+    string SupplierName,
+    decimal Amount,
+    string Status,
+    string OrderDate,
+    string DueDate,
+    string? DeliveredDate);

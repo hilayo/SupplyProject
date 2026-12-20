@@ -1,0 +1,56 @@
+﻿using Microsoft.Data.Sqlite;
+
+namespace DAL;
+
+public sealed class SqliteDatabaseInitializer
+{
+    private readonly string _connectionString;
+
+    public SqliteDatabaseInitializer(string databasePath)
+    {
+        var builder = new SqliteConnectionStringBuilder
+        {
+            DataSource = databasePath,
+            ForeignKeys = true
+        };
+        _connectionString = builder.ConnectionString;
+    }
+
+    public string ConnectionString => _connectionString;
+
+    public async Task InitializeAsync(CancellationToken cancellationToken = default)
+    {
+        await using var connection = new SqliteConnection(_connectionString);
+        await connection.OpenAsync(cancellationToken);
+
+        await using var command = connection.CreateCommand();
+        command.CommandText = """
+            CREATE TABLE IF NOT EXISTS suppliers (
+                id INTEGER PRIMARY KEY,
+                name TEXT NOT NULL
+            );
+            CREATE TABLE IF NOT EXISTS orders (
+                id INTEGER PRIMARY KEY,
+                supplier_id INTEGER NOT NULL,
+                amount NUMERIC NOT NULL,
+                status TEXT NOT NULL CHECK (status IN ('open', 'delivered', 'cancelled')),
+                order_date TEXT NOT NULL,
+                due_date TEXT NOT NULL,
+                delivered_date TEXT NULL,
+                FOREIGN KEY (supplier_id) REFERENCES suppliers(id)
+            );
+            CREATE TABLE IF NOT EXISTS delivery_log (
+                id TEXT NOT NULL,
+                supplier TEXT NULL,
+                due TEXT NULL,
+                delivered TEXT NULL
+            );
+            CREATE TABLE IF NOT EXISTS supplier_notes (
+                id TEXT PRIMARY KEY,
+                date TEXT NOT NULL,
+                text TEXT NOT NULL
+            );
+            """;
+        await command.ExecuteNonQueryAsync(cancellationToken);
+    }
+}
