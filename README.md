@@ -24,13 +24,6 @@ SupplyDB.db                    מסד הנתונים הראשי
 
 ## הגדרת והרצת ה־Backend
 
-
-ברירת המחדל היא נתיב מוחלט ל־`SupplyDB.db`. במחשב אחר יש לשנות את `Database:Path` לנתיב המתאים או להגדיר משתנה סביבה:
-
-```powershell
-$env:Database__Path="D:\נתיב\אל\SupplyDB.db"
-```
-
 2. הריצו את ה־API:
 
 ```powershell
